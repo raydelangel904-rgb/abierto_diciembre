@@ -1,11 +1,11 @@
 from analyzer.text_analyzer import (
     count_characters,
-    count_words,
-    count_sentences,
     count_paragraphs,
-    longest_word,
-    longest_sentences,
+    count_sentences,
+    count_words,
     longest_paragraphs,
+    longest_sentences,
+    longest_word,
 )
 
 text = """
