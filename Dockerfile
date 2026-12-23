@@ -1,9 +1,7 @@
-FROM python 3.15.3
+FROM python:3.15.3-slim
 WORKDIR /app
 
-COPY . . 
-
-RUN pip install -r requirements.txt
+COPY . .
 
 CMD ["python", "main.py"]
 
