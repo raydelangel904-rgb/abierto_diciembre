@@ -3,6 +3,10 @@ __pycache__/
 .venv/
 .env
 .ds_store
+.ruff_cache/
+.ruff_cache/*
+
+
 
 
 
